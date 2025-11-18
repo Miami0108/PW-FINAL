@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title> Modificar Producto </title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <h1> Modificar Producto</h1>
+        </header>
+        
+        <section>
+            <form action="modificarProducto.jsp" method="post" id="formulario" >
+                <fieldset>
+                <label for="codigo"> Código del Producto: </label>
+                <input type="number" id="codigo" name="codigo">
+                <p>
+                
+                <label for="nombre"> Nombre del Producto: </label>
+                <input type="text" id="nombre" name="nombre">
+                <p>
+                
+                <label for="marca"> Marca del Producto: </label>
+                <input type="text" id="marca" name="marca">
+                <p>
+                
+                <label for="precio"> Precio del Producto: </label>
+                <input type="number" id="precio" name="precio">
+                <p>
+                
+                    <button type="submit"> Enviar: </button>
+                </fieldset>
+            </form>
+        </section>
+    </body>
+</html>
